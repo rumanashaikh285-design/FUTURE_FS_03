@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Caffiene Cramps</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<header>
+    <nav>
+        <h1 class="logo">☕ Caffiene Cramps</h1>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><button class="theme-toggle" onclick="toggleTheme()" title="Toggle Dark Mode">🌙</button></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ===== HERO SECTION ===== -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h2>Brewed With Love 💛</h2>
+        <p>Your Daily Dose of Happiness</p>
+        <a href="#menu" class="btn">Explore Menu</a>
+    </div>
+</section>
+
+<!-- ===== MENU SECTION ===== -->
+<section class="menu" id="menu">
+    <h2 class="section-title">Our Specials</h2>
+    <div class="menu-container">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Espresso">
+            <h3>Classic Espresso</h3>
+            <p>Strong, bold & aromatic.</p>
+            <span>₹120</span>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1521302080334-4bebac2763a6" alt="Cappuccino">
+            <h3>Cappuccino</h3>
+            <p>Rich espresso with creamy foam</p>
+            <span>₹180</span>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0" alt="Waffles">
+            <h3>Waffles</h3>
+            <p>Crispy outside, soft inside</p>
+            <span>₹220</span>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b" alt="Donuts">
+            <h3>Donuts</h3>
+            <p>Soft & fluffy delight</p>
+            <span>₹100</span>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d" alt="Burger">
+            <h3>Burger with Fries</h3>
+            <p>Loaded with fresh veggies</p>
+            <span>₹250</span>
+        </div>
+
+        <div class="card">
+            <img src="9.jpeg" alt="Ice Cream">
+            <h3>Ice Cream</h3>
+            <p>Refreshing cold treat</p>
+            <span>₹90</span>
+        </div>
+
+        <div class="card">
+            <img src="10.jpeg" alt="Pastries">
+            <h3>Pastries</h3>
+            <p>Freshly baked delights</p>
+            <span>₹150</span>
+        </div>
+
+        <div class="card">
+            <img src="11.jpeg" alt="Mojito & Mocktails">
+            <h3>Mojito & Mocktails</h3>
+            <p>Cool and zesty beverages</p>
+            <span>₹120</span>
+        </div>
+    </div>
+</section>
+
+<!-- ===== GALLERY SECTION ===== -->
+<section class="gallery" id="gallery">
+    <h2 class="section-title">Our Gallery</h2>
+    <div class="gallery-container">
+        <!-- using numbered JPEG placeholders 1-8 arranged in grid -->
+        <img src="1.jpeg" alt="1.jpeg">
+        <img src="2.jpeg" alt="2.jpeg">
+        <img src="3.jpeg" alt="3.jpeg">
+        <img src="4.jpeg" alt="4.jpeg">
+        <img src="5.jpeg" alt="5.jpeg">
+        <img src="6.jpeg" alt="6.jpeg">
+        <img src="7.jpeg" alt="7.jpeg">
+        <img src="8.jpeg" alt="8.jpeg">
+    </div>
+</section>
+
+<!-- ===== REVIEWS SECTION ===== -->
+<section class="reviews" id="reviews">
+    <h2 class="section-title">Customer Reviews</h2>
+    <div class="review-container">
+
+        <div class="review-card">
+            <p>"The coffee here is absolutely amazing! Perfect vibe for studying. Can't wait to come back! 💕"</p>
+            <h4>– Sumera Anjum ⭐⭐⭐⭐⭐</h4>
+        </div>
+
+        <div class="review-card">
+            <p>"Best cappuccino I've had in a long time! The staff is so friendly and welcoming. Highly recommend! ☕"</p>
+            <h4>– Arshiya ⭐⭐⭐⭐⭐</h4>
+        </div>
+
+        <div class="review-card">
+            <p>"Love coming here with friends! The ambiance is perfect and the waffles are delicious. Great service! 😍"</p>
+            <h4>– Nikhat ⭐⭐⭐⭐⭐</h4>
+        </div>
+
+        <div class="review-card">
+            <p>"Had a wonderful experience! The coffee was superb and the staff were so kind. Highly recommend to everyone! ☕️"</p>
+            <h4>– Vasanthamma H ⭐⭐⭐⭐⭐</h4>
+        </div>
+    </div>
+</section>
+
+<!-- ===== ABOUT SECTION ===== -->
+<section class="about" id="about">
+    <div class="about-container">
+        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0" alt="Cafe Interior">
+        <div class="about-text">
+            <h2>About Caffiene Cramps</h2>
+            <p>
+                Located in Hospete, Bangalore, Caffiene Cramps is your cozy escape 
+                for freshly brewed coffee, delightful desserts, and warm conversations.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CONTACT SECTION ===== -->
+<section class="contact" id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <div class="contact-container">
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+
+        <div class="contact-info">
+            <p>📍 Hospete, Bangalore</p>
+            <p>📞 +91 7259916888</p>
+            <p>🕒 9:00 AM – 8:00 PM</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Caffiene Cramps | Brewed with ❤️</p>
+</footer>
+
+<!-- ===== CHATBOT ===== -->
+<div class="chatbot-container">
+    <div class="chatbot-header">
+        <h3>☕ Coffee Bot</h3>
+        <button class="close-chat" onclick="toggleChat()">×</button>
+    </div>
+    <div class="chatbot-messages" id="chatMessages">
+        <div class="bot-message">Hi! 👋 Welcome to Caffiene Cramps. How can I help you today?</div>
+    </div>
+    <div class="chatbot-input">
+        <input type="text" id="chatInput" placeholder="Ask me anything..." onkeypress="handleKeyPress(event)">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+</div>
+
+<button class="chatbot-toggle" onclick="toggleChat()">💬</button>
+
+<script>
+function toggleChat() {
+    const container = document.querySelector('.chatbot-container');
+    const toggle = document.querySelector('.chatbot-toggle');
+    container.classList.toggle('active');
+    toggle.classList.toggle('hidden');
+}
+
+function sendMessage() {
+    const input = document.getElementById('chatInput');
+    const message = input.value.trim();
+    
+    if (message === '') return;
+    
+    const messagesDiv = document.getElementById('chatMessages');
+    
+    // User message
+    const userMsg = document.createElement('div');
+    userMsg.className = 'user-message';
+    userMsg.textContent = message;
+    messagesDiv.appendChild(userMsg);
+    
+    input.value = '';
+    messagesDiv.scrollTop = messagesDiv.scrollHeight;
+    
+    // Bot response
+    setTimeout(() => {
+        const botMsg = document.createElement('div');
+        botMsg.className = 'bot-message';
+        botMsg.textContent = getBotResponse(message.toLowerCase());
+        messagesDiv.appendChild(botMsg);
+        messagesDiv.scrollTop = messagesDiv.scrollHeight;
+    }, 600);
+}
+
+function getBotResponse(message) {
+    const responses = {
+        'menu': 'Our menu includes espresso, cappuccino, waffles, donuts, burgers & caramel lattes! What interests you? ☕',
+        'price': 'Our items range from ₹100 to ₹250. Check our menu for details! 💰',
+        'hours': 'We are open from 9:00 AM to 8:00 PM daily! 🕒',
+        'location': 'We\'re located in Hospete, Bangalore! 📍',
+        'contact': 'Call us at +91 7259916888 or visit us! 📞',
+        'hi': 'Hey there! 👋 How can I help?',
+        'hello': 'Hello! 👋 What can I help you with?',
+        'thanks': 'You\'re welcome! 😊',
+        'thank you': 'Happy to help! ☕',
+        'bye': 'See you soon! Come visit us! 👋',
+        'order': 'You can visit us to order! We\'re open 9 AM - 8 PM ☕'
+    };
+    
+    for (let key in responses) {
+        if (message.includes(key)) {
+            return responses[key];
+        }
+    }
+    
+    return 'That\'s a great question! Feel free to visit us or call +91 7259916888 for more info! ☕';
+}
+
+function handleKeyPress(event) {
+    if (event.key === 'Enter') {
+        sendMessage();
+    }
+}
+
+// Theme Toggle
+function toggleTheme() {
+    const html = document.documentElement;
+    const currentTheme = html.getAttribute('data-theme');
+    const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+    
+    html.setAttribute('data-theme', newTheme);
+    localStorage.setItem('theme', newTheme);
+    
+    const toggle = document.querySelector('.theme-toggle');
+    toggle.textContent = newTheme === 'dark' ? '☀️' : '🌙';
+}
+
+// Load saved theme on page load
+window.addEventListener('DOMContentLoaded', () => {
+    const savedTheme = localStorage.getItem('theme') || 'light';
+    document.documentElement.setAttribute('data-theme', savedTheme);
+    
+    const toggle = document.querySelector('.theme-toggle');
+    toggle.textContent = savedTheme === 'dark' ? '☀️' : '🌙';
+});
+</script>
+
+</body>
+</html>
